@@ -1,1 +1,2 @@
-Welcome to the main-web-redesign_draft wiki!
+Instructions for Special Collections
+* [Spec instructions for updating Spec pages]()
